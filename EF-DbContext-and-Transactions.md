@@ -3,7 +3,7 @@ https://msdn.microsoft.com/en-us/library/dn456843(v=vs.113).aspx
 
 > In all versions of Entity Framework, whenever you execute SaveChanges() to insert, update or delete on the database the framework will wrap that operation in a transaction. This transaction lasts only long enough to execute the operation and then completes. When you execute another such operation a new transaction is started.
 
-* Can 'that' operation consist of multiple commands?
+* Will two updates in the same dbContext be executed within the same transaction?
 
 ### Logging queries to ensure:
 * https://stackoverflow.com/questions/23804783/log-queries-executed-by-entity-framework-dbcontext
