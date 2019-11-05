@@ -10,6 +10,10 @@
 >     END
 > END;
 
+Fix: 
+* https://github.com/aspnet/EntityFrameworkCore/issues/10726
+* https://stackoverflow.com/questions/16729520/incorrect-syntax-near-the-keyword-procedure (apply EXEC ('') instead of GO)
+
 Similar Questions / Solutions:
 	• https://github.com/aspnet/EntityFrameworkCore/issues/10726
 		○ https://github.com/aspnet/EntityFrameworkCore/issues/12911#issuecomment-416699916
